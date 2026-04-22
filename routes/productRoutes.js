@@ -1,7 +1,7 @@
 const express = require('express');
 const router  = express.Router();
 
-const {getProducts, addProduct, updateProduct, deleteProduct, purchaseProduct, dispatchProduct, getAllTransaction, getLowStoackProduct, getTotalProductValue, getProductsSummary}  = require('../controllers/productController')
+const { getProducts, addProduct, updateProduct, deleteProduct, purchaseProduct, dispatchProduct, getAllTransaction, getLowStockProduct,getTotalProductValue, getProductsSummary }  = require('../controllers/productController')
 
 
 
@@ -39,7 +39,7 @@ router.post('/dispatch', dispatchProduct)
 
 router.get('/transactions', getAllTransaction)
 
-router.get('/low-stock', getLowStoackProduct)
+router.get('/low-stock', getLowStockProduct)
 
 router.get('/stock-value', getTotalProductValue)
 
